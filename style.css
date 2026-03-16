@@ -1,0 +1,539 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.banner {
+    background-color: #000;
+    width: 90%;
+    max-width: 1000px;
+    height: 250px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 0 10%;
+    position: relative;
+}
+
+.banner-content h1 {
+    color: white;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.banner-content span {
+    font-weight: bold;
+}
+
+.banner-image {
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+}
+
+.banner-image img {
+    height: 90%;
+    object-fit: contain;
+}
+
+.footer-text {
+    width: 90%;
+    max-width: 1000px;
+    margin-top: 20px;
+    color: #888;
+    font-size: 18px;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .banner {
+        height: 180px;
+        flex-direction: row;
+        padding: 0 5%;
+    }
+
+    .banner-content h1 {
+        font-size: 18px;
+    }
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 50px;
+    background-color: #f5f5f7;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 30px;
+    width: 280px;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.image-box img {
+    max-width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 30px;
+}
+
+.card p {
+    font-family: sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.section-title {
+    font-family: 'Segoe UI', sans-serif;
+    color: #838383;
+    font-size: 20px;
+    font-weight: 500;
+    margin: 40px 0 20px 0;
+    width: 100%;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 25px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.heart {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 22px;
+    color: #333;
+    cursor: pointer;
+}
+
+.product-image {
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.product-image img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.product-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.product-name {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    color: #1c1c1c;
+}
+
+.product-price {
+    font-family: 'Segoe UI', sans-serif;
+    color: #ffa542;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.product-rating {
+    margin-top: 10px;
+    color: #ffbe00;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: #fff;
+    border-radius: 30px 30px 0 0;
+    padding: 30px 0;
+    margin-top: 50px;
+    width: 50%;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 20px;
+}
+
+.footer-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-nav li {
+    margin-bottom: 12px;
+}
+
+.footer-services {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.product-detail-card {
+    background: #fff;
+    border-radius: 30px;
+    padding: 30px;
+    max-width: 1100px;
+    margin: 20px auto 60px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.brand-badge {
+    background-color: #f36d21;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.main-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 200px);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+}
+
+.gallery-item img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 30px;
+}
+
+.product-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.price-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.final-price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f36d21;
+}
+
+.discount-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 16px;
+}
+
+.discount-tag {
+    color: #ff4d4d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.description-section {
+    padding: 40px 0;
+    background-color: transparent;
+}
+
+.description-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.specs-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    flex: 1;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.specs-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+.spec-item {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #333;
+}
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 250px;
+}
+
+.btn-buy,
+.btn-add-cart {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.btn-add-cart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-buy:hover,
+.btn-add-cart:hover {
+    background-color: #333;
+}
+
+.footer {
+    background-color: #fff;
+    border-radius: 30px 30px 0 0;
+    padding: 30px 0;
+    margin-top: 50px;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 20px;
+}
+
+.footer-logo h2 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.footer-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-nav ul li {
+    margin-bottom: 10px;
+}
+
+.footer-nav ul li a,
+.footer-services a {
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+}
+
+.lang-switcher {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.lang-item {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.lang-item.active {
+    color: #ffa542;
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social img {
+    width: 25px;
+    height: 25px;
+    opacity: 0.8;
+}
+
+/* meida */
+
+media (max-width: 850px) {
+    body {
+        padding-top: 20px;
+    }
+
+    /* 1. Banner qismi */
+    .banner {
+        height: auto;
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+        width: 95%;
+    }
+
+    .banner-content h1 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .banner-image {
+        height: 150px;
+        justify-content: center;
+    }
+
+    /* 2. G'iloflar bo'limi (Стеклянные, Силиконовые...) */
+    .container {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* 3. Mahsulotlar setkasi (Quloqchinlar) */
+    .product-grid {
+        grid-template-columns: 1fr 1fr;
+        /* 2 tadan mahsulot */
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    /* 4. Avto-xolder galereyasi */
+    .main-gallery {
+        grid-template-rows: auto;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-item.large {
+        grid-column: span 2;
+    }
+
+    /* 5. Ta'rif va tugmalar qismi */
+    .description-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .action-buttons {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .btn-buy,
+    .btn-add-cart {
+        width: 100%;
+    }
+
+    /* 6. Footer (Pastki qism) */
+    .footer {
+        width: 100%;
+        border-radius: 20px 20px 0 0;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-social {
+        margin-top: 10px;
+    }
+}
+
+/* Kichik telefonlar uchun (iPhone SE va shunga o'xshash) */
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+        /* 1 tadan mahsulot */
+    }
+
+    .banner-content h1 {
+        font-size: 18px;
+    }
+}
